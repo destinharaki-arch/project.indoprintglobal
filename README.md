@@ -1,0 +1,2 @@
+# project.indoprintglobal
+sablon sticker
